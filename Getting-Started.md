@@ -1,5 +1,5 @@
 # Contents
-In order to use the ElectronPID package in your analysis code, you must first follow this guide. There are two methods to go about doing this: (1) cloning the repo and using maven to create the package, (2) using the JAR that is distributed to you. We will go over step 1, the hardest of the two options. 
+In order to use the ElectronPID package in your analysis code, you must first follow this guide. There are two methods to go about doing this: (1) cloning the repo and using maven to create the package, (2) using the JAR that is distributed to you. We will go over step 1, the hardest of the two options. Skip to step 3 if you want to use it in a groovy script.
 
 _This guide assumes you have java already installed **and** are working on JLAB's farm_
 
