@@ -1,0 +1,86 @@
+# Contents
+
+1. [Particle ID Package (PIP) and EventBuilder Cuts](#PIP-and-EventBuilder-Cuts)
+2. [Comparison between PIP and EventBuilder Implementation](#Comparison-between-PIP-and-EventBuilder)
+3. [Comparison between PIP and EventBuilder Fiducial Region Cuts](#Comparison-between-PIP-and-EventBuilder-Fiducial-Region-Cuts)
+4. [Comparison between PIP and EventBuilder Sampling Fraction Cuts](#Comparison-between-PIP-and-EventBuilder-Sampling-Fraction-Cuts)
+
+## 1. PIP and EventBuilder Cuts 
+This section covers the procedure used in selecting an electron candidate from the event. The following list represents the order of the cuts applied: 
+
+<table>
+<tr><th>PIP Cuts </th><th>EventBuilder Cuts </th></tr>
+<tr><td>
+
+| Cut Name |
+|--|
+| Negative Charge              |
+| DC Region 1 Fiducial Cut     | 
+| DC Region 2 Fiducial Cut     |
+| DC Region 3 Fiducial Cut     |
+| PCAL Fiducial Cut            |
+| FTOF Hit Response            |
+| Sampling Fraction Cut        | 
+| HTCC Nphe Cut                |
+| Minimum Momentum Cut         |
+| PCAL Energy Deposited Cut    |
+| Vertex Cut                   |
+
+</td><td>
+
+| Cut Name |
+|--|
+| Negative Charge Cut       |
+| Sampling Fraction Cut     |
+| HTCC Nphe Cut             |
+| FTOF Hit Response         |
+| PCAL Energy Deposited Cut |
+</td></tr> </table>
+
+
+## 2. Comparison between PIP and EventBuilder
+The following briefly outlines what is carried out in both EventBuilder and PIP to assign a particle an electron 'tag'.
+### a. EventBuilder Electron Selection
+
+#### i. Track Assignment 
+Charged particles are mapped to tracks based on geometrical matching which takes multiple detector responses and compares it with a predicted trajectory. The difference between these two points, the detector hit and predicted track hit, is known as Distance of Closest Approach (DOCA). Detector responses, typically hit based information, which fall within a loose and flat detector dependent cut range of 15-20 cm for the DOCA are qualified for a particle track. The tracks are organized with tracks with those from the Forward Detector first, the Central Detector second, and lastly those "tracks" from the Forward Tagger. 
+
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/structure/recparticlearray_sort.png)
+
+After a track is found it must be associated to a particle type, which is discussed next. 
+
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/recon_doca/clas12_recon_doca_ftof1b.png "FTOF1B DOCA")
+
+#### ii. Assigning an ID to a particle track
+EventBuilder takes the tracks after reconstruction and assigns a tag to each track, or a particle ID. However, an event must have a trigger electron present, and if not then another particle must be found for triggering on. The trigger particle is assigned to a track that meets each of the requirements under the 'EventBuilder Cuts' table _in addition_ to a response in the FTOF ( preferential to layer 1B with better timing resolution ). If the track does not meet the above criteria, the track with the highest energy and a hit in the FTOF is assumed to be a pion. This trigger track is thus assigned as an electron or pion, and placed into the 0<sup>th</sup> index of the "REC::Particle" bank. Any other tracks with a momentum less than the trigger electron but also passes the cuts in EventBuilder Table are tagged with an electron id, similarly for anti-electrons. Therefore, all tracks that are labeled as an (anti)electron must pass the specified EventBuilder cuts, and ones with the highest momentum in the event are also taken to create an event start time/used as the trigger particle.
+
+
+### b. PIP Electron Selection 
+A similar approach to EventBuilder is taken in the PIP framework. Particle ID Package (PIP) is a wrapper on top of EventBuilder which provides users with the ability to apply additional cuts for improved particle id. The `ElectronPID` class loops over all the REC::Particle bank tracks and assigns a boolean whether or not the track passed all the specified cuts in the PIP Cut table. It then returns the highest energy track among all electron candidates within the event. The return items is a Java object that with the key as a boolean, and the value as the index of the electron candidate within REC::Particle Bank. 
+
+### 3. Comparison between PIP and EventBuilder Fiducial Region Cuts
+
+EventBuilder in its current stage does not implement fiducial cuts, whereas PIP does. The fiducial regions that PIP accounts for include DC regions 1 through 3, and PCAL edges. Tracks outside a local fiducial region are poorly reconstructed and in the case of the PCAL may not correctly represent the energy of the track. To remove these regions PIP draws from a database containing tight, nominal, and loose values which allows for easy of use during systematic error studies which rely heavily on altering the cut boundaries. In its current form the cut boundaries where taken by eye where there was a noticeable drop is rates across the local hit region. It is critical to implement these cuts first as many other variables may poorly represent the data. For example the sampling fraction plots will contain poorly reconstructed tracks at the higher momentum range resulting in poor sampling fraction fits and thus poorly defined momentum and sector dependent sampling fraction cuts.
+
+The 2D histograms below present fiducial cuts (red lines) implemented for each detector volume in the order they occur within the code.
+
+### a. PCAL Fiducial Cut
+Creating the boundary for this cut first requires finding a pseudo electron candidate; pseudo in the sense that a plausible electron must be identified from a handful of cuts before determining the cut region. This reasons for this is each of the negatively charged particles have a unique fiducial region that is dependent on how they interact with the calorimeter detector volume.   
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_3049_el_pcalhitxy_cutlvl4_final.png)
+
+### b. Drift Chamber Fiducial Cut
+DC Fiducial Cuts for all charged tracks.
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_el_dc_R1_allcharge_final.png)
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_el_dc_R2_allcharge_final.png)
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_el_dc_R3_allcharge_final.png)
+
+## 4. Comparison between PIP and EventBuilder Sampling Fraction Cuts 
+Below are plots featuring results from both PIP and EventBuilder for the electron candidate for a given sector from _run 3048_. Electron candidates from EventBuilder, which preferentially takes the primary electron track and places in the first element of "REC::Particle", are plotted by choosing only tracks with index 0 and PID == 11.
+
+### a.EventBuilder SF Results:
+Below is an example of the sampling fraction per sector with the EventBuilder sampling fraction cut overlaid on each. The fit was produced by fitting a momentum dependent function of the form to the sampling fraction integrated over all sectors.  are of candidate particles that are in the zeroth index of the REC::Particle bank with a defined PID of 11. 
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/clas12pid/Slide1.png)
+
+Whereas in PIP the electron candidate sampling fraction cut is implemented based on subset of the data from the run. As seen here
+
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/g_meansf_sector_3048_bc.png)
