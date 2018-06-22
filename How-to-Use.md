@@ -16,7 +16,7 @@ As each run has it's own set of parameters that are propagated throughout the co
 
 ```javascript
 int run_number = 4013;
-RunPropertiesLoader run_properties = new RunPropertiesLoader(); 
+RunPropertiesLoader run_properties = new RunPropertiesLoader(run_number,"DATA"); 
 ```
 
 The RunPropertiesLoader constructor calls the following two methods to ensure all variables for that run are initialized.
@@ -31,7 +31,7 @@ This will take care of setting up the beam energy, current, Faraday Cup status, 
 Secondly, run dependent cut values must be loaded for each run. This is simply done by adding the following lines to your code. It is important to specify which cut level is being used in the second argument of the 'loadRunCuts' method. The possible options are: cut_min, cut_nom, cut_max. 
 
 ```javascript
-CutLoader cut_loader = new CutLoader();
+CutLoader cut_loader = new CutLoader(run_number,"DATA","cut_nom");
 ```
 
 Similarly the CutLoader constructor calls the appropriate methods to ensure all cut parameters are set without the user having to do much other than write the above line in their groovy script.
@@ -71,9 +71,7 @@ The return of getResult is a boolean and the index of the electron candidate wit
 
 Below is a link that provides an out of the box working example to better see how all the `RunPropertiesLoader`, ` CutLoader`, and `ElectronPID` classes work together for a simple pid experience. 
 
-[View example script](https://github.com/kuantumlad/clas12_phi/blob/master/test_pid.groovy)
+[View example script](https://github.com/kuantumlad/clas12_pip/blob/master/test_pid.groovy)
 
 
 # Advanced Usage
-
-In the event that additional 
