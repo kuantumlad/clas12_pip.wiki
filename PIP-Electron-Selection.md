@@ -66,14 +66,13 @@ The 2D histograms below present fiducial cuts (red lines) implemented for each d
 
 ### a. PCAL Fiducial Cut
 Creating the boundary for this cut first requires finding a pseudo electron candidate; pseudo in the sense that a plausible electron must be identified from a handful of cuts before determining the cut region. This reasons for this is each of the negatively charged particles have a unique fiducial region that is dependent on how they interact with the calorimeter detector volume.   
-![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_3049_el_pcalhitxy_cutlvl4_final.png)
 
 ### b. Drift Chamber Fiducial Cut
 DC Fiducial Cuts for all charged tracks.
 
 
 ## 4. Comparison between PIP and EventBuilder Sampling Fraction Cuts 
-Below are plots featuring results from both PIP and EventBuilder for the electron candidate for a given sector from _run 3048_. Electron candidates from EventBuilder, which preferentially takes the primary electron track and places in the first element of "REC::Particle", are plotted by choosing only tracks with index 0 and PID == 11.
+Below are plots featuring results from both PIP and EventBuilder for the electron candidate for a given sector from _run 4031_. Electron candidates from EventBuilder, which preferentially takes the primary electron track and places in the first element of "REC::Particle", are plotted by choosing only tracks with index 0 and PID == 11.
 
 ### a.EventBuilder SF Results:
 Below is an example of the sampling fraction per sector with the EventBuilder sampling fraction cut overlaid on each. The fit was produced by fitting a momentum dependent function of the form to the sampling fraction integrated over all sectors.  are of candidate particles that are in the zeroth index of the REC::Particle bank with a defined PID of 11. 
@@ -81,4 +80,3 @@ Below is an example of the sampling fraction per sector with the EventBuilder sa
 
 Whereas in PIP the electron candidate sampling fraction cut is implemented based on subset of the data from the run. As seen here
 
-![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/g_meansf_sector_3048_bc.png)
