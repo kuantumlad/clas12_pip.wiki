@@ -20,7 +20,7 @@ The Java ARchive file, JAR file, is like a zip file that contains compiled java 
 ```shell 
 mkdir /u/home/[USERNAME]/clasElectronPID
 cd /u/home/[USERNAME]/clasElectronPID
-git clone https://github.com/kuantumlad/clas12_phi.git
+git clone https://github.com/kuantumlad/clas12_pip.git
 ```
 
 # 2. Using Maven to Create the JAR
@@ -44,7 +44,7 @@ OS name: "linux", version: "3.10.0-693.21.1.el7.x86_64", arch: "amd64", family: 
 
 Included in the repository that was cloned is the `pom.xml` file that is the heart of the project's configuration in Maven. While scary looking the pom file contains all the information needed to build this project in the way you want. Want to use the project in a groovy script. Easy. Use this as a dependency in your code? Done. We will get to those later items later, but for now we do not need to know everything in the pom file. 
 
-The overall structure of the pom file is found [here](https://github.com/kuantumlad/clas12_phi/blob/master/pom.xml)
+The overall structure of the pom file is found [here](https://github.com/kuantumlad/clas12_pip/blob/master/pom.xml)
 
 Next you will need to cd to the directory the pom file is in and type into the terminal
 
