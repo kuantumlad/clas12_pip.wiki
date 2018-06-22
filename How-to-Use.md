@@ -47,7 +47,6 @@ After the run properties are loaded the next step is initializing the ElectronPI
 
 ```javascript
 ElectronPID find_el = new ElectronPID();
-find_el.initializeCuts();
 ```
 
 User defined cuts are also available by specifying the exact cuts in a JSON file under the 'el_cuts' section. 
