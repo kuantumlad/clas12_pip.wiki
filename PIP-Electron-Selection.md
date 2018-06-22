@@ -70,9 +70,7 @@ Creating the boundary for this cut first requires finding a pseudo electron cand
 
 ### b. Drift Chamber Fiducial Cut
 DC Fiducial Cuts for all charged tracks.
-![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_el_dc_R1_allcharge_final.png)
-![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_el_dc_R2_allcharge_final.png)
-![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_el_dc_R3_allcharge_final.png)
+
 
 ## 4. Comparison between PIP and EventBuilder Sampling Fraction Cuts 
 Below are plots featuring results from both PIP and EventBuilder for the electron candidate for a given sector from _run 3048_. Electron candidates from EventBuilder, which preferentially takes the primary electron track and places in the first element of "REC::Particle", are plotted by choosing only tracks with index 0 and PID == 11.
