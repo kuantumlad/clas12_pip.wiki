@@ -67,7 +67,8 @@ The last of the output from maven should resemble
 
 # 3. Using PIP in Groovy
 
-It is now that you will be able to use the ElectronPID package in your groovy scripts by adding the following line at the beginning of the .groovy file: 
+First download the latest release of the Particle ID Electron Package from the Release tab on the github page. Next, `cd` to the home directory and look for a `.groovy` folder. If you do not have one make the directory by typing `mkdir .groovy`, cd into that and if no `lib` directory exists then make one. Move the electron PIP JAR file into this directory. Better yet you can download the JAR file into that folder using github. It is now that you will be able to use the ElectronPID package in your groovy scripts by adding the following line at the beginning of the .groovy file: 
+
 ```javascript
 package org.jlab.clas.analysis.clary 
 ```
