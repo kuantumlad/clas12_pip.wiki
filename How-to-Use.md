@@ -17,15 +17,26 @@ As each run has it's own set of parameters that are propagated throughout the co
 ```javascript
 int run_number = 4013;
 RunPropertiesLoader run_properties = new RunPropertiesLoader(); 
+```
+
+The RunPropertiesLoader constructor calls the following two methods to ensure all variables for that run are initialized.
+
+```javascript
 run_properties.loadRunProperties(run_number);
 run_properties.setRunProperties();
 ```
+
 This will take care of setting up the beam energy, current, Faraday Cup status, etc. for use throughout your project.
 
 Secondly, run dependent cut values must be loaded for each run. This is simply done by adding the following lines to your code. It is important to specify which cut level is being used in the second argument of the 'loadRunCuts' method. The possible options are: cut_min, cut_nom, cut_max. 
 
 ```javascript
 CutLoader cut_loader = new CutLoader();
+```
+
+Similarly the CutLoader constructor calls the appropriate methods to ensure all cut parameters are set without the user having to do much other than write the above line in their groovy script.
+
+```javascript
 cut_loader.loadRunCuts(run_number,"cut_nom");
 cut_loader.setRunCuts();
 cut_loader.printRunCuts();
