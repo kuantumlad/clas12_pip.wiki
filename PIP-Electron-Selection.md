@@ -15,12 +15,12 @@ This section covers the procedure used in selecting an electron candidate from t
 | Cut Name |
 |--|
 | Negative Charge              |
+| PCAL Fiducial Cut            |
 | DC Region 1 Fiducial Cut     | 
 | DC Region 2 Fiducial Cut     |
 | DC Region 3 Fiducial Cut     |
-| PCAL Fiducial Cut            |
-| FTOF Hit Response            |
-| Sampling Fraction Cut        | 
+| Sampling Fraction Cut        |
+| FTOF Hit Response            | 
 | HTCC Nphe Cut                |
 | Minimum Momentum Cut         |
 | PCAL Energy Deposited Cut    |
@@ -79,4 +79,3 @@ Below is an example of the sampling fraction per sector with the EventBuilder sa
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/clas12pid/Slide1.png)
 
 Whereas in PIP the electron candidate sampling fraction cut is implemented based on subset of the data from the run. As seen here
-
