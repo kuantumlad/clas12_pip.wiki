@@ -1,5 +1,5 @@
 # Contents
-In order to use the ElectronPID package in your analysis code, you must first follow this guide. There are two methods to go about doing this: (1) cloning the repo and using maven to create the package, (2) using the JAR that is distributed to you. We will go over step 1, the hardest of the two options. Skip to step 3 if you want to use it in a groovy script.
+In order to use the ElectronPID package in your analysis code, you must first follow this guide. There are two methods to go about doing this: (1) cloning the repo and using maven to create the package, (2) using the JAR that is distributed to you. We will go over step 1, the hardest of the two options. Skip to step 3 if you want to use the package in a groovy script.
 
 _This guide assumes you have java already installed **and** are working on JLAB's farm_
 
@@ -67,7 +67,7 @@ The last of the output from maven should resemble
 
 # 3. Using PIP in Groovy
 
-First download the latest release of the Particle ID Electron Package from the Release tab on the github page. Next, `cd` to the home directory and look for a `.groovy` folder. If you do not have one make the directory by typing `mkdir .groovy`, cd into that and if no `lib` directory exists then make one. Move the electron PIP JAR file into this directory. Better yet you can download the JAR file into that folder using github. It is now that you will be able to use the ElectronPID package in your groovy scripts by adding the following line at the beginning of the .groovy file: 
+First download the latest release of the Particle ID Electron Package from the Release tab on the github page. Next, `cd` to the home directory and look for a `.groovy` folder. If you do not have one make the directory by typing `mkdir .groovy`, cd into that and if no `lib` directory exists then make one. Move the electron PIP JAR file into `~.groovy/lib/` . Better yet you can download the JAR file into that folder using github. It is now that you will be able to use the ElectronPID package in your groovy scripts by adding the following line at the beginning of the .groovy file: 
 
 ```javascript
 package org.jlab.clas.analysis.clary 
