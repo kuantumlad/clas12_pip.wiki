@@ -75,6 +75,10 @@ DC Fiducial Cuts for all charged tracks. The hit position of a track is displaye
 
 ### b. PCAL Fiducial Cut
 Creating the boundary for this cut first requires finding a pseudo electron candidate; pseudo in the sense that a plausible electron must be identified from a handful of cuts before determining the cut region. This reasons for this is each of the negatively charged particles have a unique fiducial region that is dependent on how they interact with the calorimeter detector volume. Another way of deterring the fiducial region of the PCAL is by mapping out the value of a track's sampling fraction over the surface of the detector. Thereby this allows one to see how far in from the edge of the detector the shower created by incident tracks are properly reported.
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_all_sector_pcal_sfxy.pdf)
+
+A zoomed in version of the cut region is presented here also for one sector with the first four cuts implemented to find a pseudo-electron candidate. 
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_3049_el_pcalhitxy_cutlvl4_final.png)
 
 ## Comparison between PIP and EventBuilder Sampling Fraction Cuts 
 Below are plots featuring results from both PIP and EventBuilder for the electron candidate for a given sector from _run 4031_. Electron candidates from EventBuilder, which preferentially takes the primary electron track and places in the first element of "REC::Particle", are plotted by choosing only tracks with index 0 and PID == 11.
