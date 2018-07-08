@@ -6,6 +6,7 @@
 4. [Comparison between PIP and EventBuilder Sampling Fraction Cuts](#comparison-between-pip-and-eventbuilder-sampling-fraction-cuts)
 5. [Comparison between PIP and EventBuilder Minimum Momentum Cuts](#comparison-between-pip-and-eventbuilder-minimum-momentum-cuts)
 6. [Comparison between PIP and EventBuilder Vertex Cuts](#comparison-between-pip-and-eventbuilder-vertex-cuts)
+7. [Cut Discrimination Power](#cut-discrimination-power)
 
 ## PIP and EventBuilder Cuts 
 This section covers the procedure used in selecting an electron candidate from the event. The following list represents the order of the cuts applied: 
@@ -113,3 +114,22 @@ Low momentum electron candidates are removed by requiring their momentum to be g
 A sector dependent vertex cut is implements to ensure that the electron candidates are from the target cell as opposed to the foil downstream or tracks that were poorly reconstructed back to the origin, or target cell. The reason for sector dependent cuts is that the measured magnetic field map in the hall will, if measured poorly, will result in the measured target position being slightly shifted as clearly seen in the below figure. Note the straight red lines represent the maximum limit across all sectors for the cut. 
 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_el_phivz_comp.png)
+
+## Cut Discrimination Power
+Measuring the strength of each cut used to determine an electron candidate was done by taking fraction of the total number that passed the Nth cut to the total number of negative tracks. In this way it is possible to determine how many negative tracks passed each cut independent of other cuts. For example out of all negative tracks, 84.29 % passed the DC R1 Fiducial cut. 
+
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/cut_discr_4013.png)
+
+## Final PIP Electron Sample
+On the other hand to see the stacked effect of multiple cuts being applied in a specific order a funnel plot was created to visually see the impact of each cut at various cut levels. The total number of negative tracks that the analysis starts with is at the top, and the total number of final electron candidates is at the very bottom.
+
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/cut_rates_4013.png)
+
+Lastly the final sample of electron candidates as determined by PIP versus EventBuilder for three kinematic variables: momentum, theta, and phi, are plotted for comparison. 
+
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_comp_el_pid.png)
+
+The final invariant mass spectrum produced by PIP.
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_w_bc.png)
+
+ 
