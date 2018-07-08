@@ -69,7 +69,9 @@ EventBuilder in its current stage does not implement fiducial cuts, whereas PIP 
 The 2D histograms below present fiducial cuts (red lines) implemented for each detector volume in the order they occur within the code.  
 
 ### a. Drift Chamber Fiducial Cut
-DC Fiducial Cuts for all charged tracks. The hit position of a track is displayed in the coordinate system of the hall. Hit positions within each detector volume are determined by using the REC::Traj banks x and y variables at each super layer of the drift chambers as determined by reconstruction. Sector based information is provided in the REC::Track bank. 
+DC Fiducial Cuts for all charged tracks. The hit position of a track is displayed in the coordinate system of the hall. Hit positions within each detector volume are determined by using the REC::Traj banks x and y variables at each super layer of the drift chambers as determined by reconstruction. Sector based information is provided in the REC::Track bank. The cut boundary is shown for the drift chamber in region 2 below before, after, and with all the sectors rotated together. 
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_el_dchit_R2_traj_cuts.png)
+
 
 ### b. PCAL Fiducial Cut
 Creating the boundary for this cut first requires finding a pseudo electron candidate; pseudo in the sense that a plausible electron must be identified from a handful of cuts before determining the cut region. This reasons for this is each of the negatively charged particles have a unique fiducial region that is dependent on how they interact with the calorimeter detector volume. Another way of deterring the fiducial region of the PCAL is by mapping out the value of a track's sampling fraction over the surface of the detector. Thereby this allows one to see how far in from the edge of the detector the shower created by incident tracks are properly reported.
