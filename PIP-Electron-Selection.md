@@ -1,9 +1,9 @@
 # Contents
 
-[Particle ID Package (PIP) and EventBuilder Cuts](#pip-and-eventbuilder-cuts)
-[Comparison between PIP and EventBuilder Implementation](#comparison-between-pip-and-eventbuilder-implementation)
-[Comparison between PIP and EventBuilder Fiducial Region Cuts](#Comparison-between-PIP-and-EventBuilder-Fiducial-Region-Cuts)
-[Comparison between PIP and EventBuilder Sampling Fraction Cuts](#Comparison-between-PIP-and-EventBuilder-Sampling-Fraction-Cuts)
+*[Particle ID Package (PIP) and EventBuilder Cuts](#pip-and-eventbuilder-cuts)
+*[Comparison between PIP and EventBuilder Implementation](#comparison-between-pip-and-eventbuilder-*implementation)
+*[Comparison between PIP and EventBuilder Fiducial Region Cuts](#Comparison-between-PIP-and-EventBuilder-Fiducial-Region-Cuts)
+*[Comparison between PIP and EventBuilder Sampling Fraction Cuts](#Comparison-between-PIP-and-EventBuilder-Sampling-Fraction-Cuts)
 
 ## 1. PIP and EventBuilder Cuts 
 This section covers the procedure used in selecting an electron candidate from the event. The following list represents the order of the cuts applied: 
