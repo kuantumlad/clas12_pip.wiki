@@ -7,6 +7,7 @@
 3. [Advanced Usage](#advanced-usage)
 
 The underlying structure of the code tries to utilize OOP to the fullest extent possible so that the user only supplies basic information for processing events. Below is a flowchart presenting in a diagrammatic way the execution of the underlying structure. 
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/electron_pid_flowchart.pdf)
 
 # Setting up your Code
 
