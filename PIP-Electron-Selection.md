@@ -135,4 +135,6 @@ The final invariant mass spectrum produced by PIP.
 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_w_bc.png)
 
+The final exclusive variables such as Q2 and Bjorken x is plotted below with all final electron candidate particles from PIP (left) and EventBuilder (right) without any additional cuts.
+
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_comp_q2x.png)
