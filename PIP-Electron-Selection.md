@@ -107,3 +107,8 @@ Low momentum electron candidates are removed by requiring their momentum to be g
 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_thetap_comp.png)
 
+## Comparison between PIP and EventBuilder Vertex Cuts
+A sector dependent vertex cut is implements to ensure that the electron candidates are from the target cell as opposed to the foil downstream or tracks that were poorly reconstructed back to the origin, or target cell. The reason for sector dependent cuts is that the measured magnetic field map in the hall will, if measured poorly, will result in the measured target position being slightly shifted as clearly seen in the below figure. Note the straight red lines represent the maximum limit across all sectors for the cut. 
+
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_el_phivz_comp.png)
+
