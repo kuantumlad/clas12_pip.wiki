@@ -38,7 +38,7 @@ This section covers the procedure used in selecting an electron candidate from t
 </td></tr> </table>
 
 
-## 2. Comparison between PIP and EventBuilder
+## 2. Comparison between PIP and EventBuilder Implementation
 The following briefly outlines what is carried out in both EventBuilder and PIP to assign a particle an electron 'tag'.
 ### a. EventBuilder Electron Selection
 
