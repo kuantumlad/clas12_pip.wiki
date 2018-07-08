@@ -70,11 +70,13 @@ The 2D histograms below present fiducial cuts (red lines) implemented for each d
 
 ### a. Drift Chamber Fiducial Cut
 DC Fiducial Cuts for all charged tracks. The hit position of a track is displayed in the coordinate system of the hall. Hit positions within each detector volume are determined by using the REC::Traj banks x and y variables at each super layer of the drift chambers as determined by reconstruction. Sector based information is provided in the REC::Track bank. The cut boundary, denoted by the red line, is shown for the drift chamber in region 2 in the following plot for all negative tracks before cuts (left), after fiducial cut (middle), and with all the sectors rotated together (right). Here the data is taken from an in-bending run, meaning the electron's trajectory is closer to the beam line, whereas for an out-bending run the negative tracks would hit toward the middle of the drift chambers. The degree of this depends on the magnetic field strength. 
+
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_el_dchit_R2_traj_cuts.png)
 
 
 ### b. PCAL Fiducial Cut
-Creating the boundary for this cut first requires finding a pseudo electron candidate; pseudo in the sense that a plausible electron must be identified from a handful of cuts before determining the cut region. This reasons for this is each of the negatively charged particles have a unique fiducial region that is dependent on how they interact with the calorimeter detector volume. Another way of deterring the fiducial region of the PCAL is by mapping out the value of a track's sampling fraction over the surface of the detector. Thereby this allows one to see how far in from the edge of the detector the shower created by incident tracks are properly reported.
+Creating the boundary for this cut first requires finding a pseudo electron candidate; pseudo in the sense that a plausible electron must be identified from a handful of cuts before determining the cut region. This reasons for this is each of the negatively charged particles have a unique fiducial region that is dependent on how they interact with the calorimeter detector volume. Another way of deterring the fiducial region of the PCAL is by mapping out the value of a track's sampling fraction over the surface of the detector. Thereby this allows one to see how far in from the edge of the detector the shower created by incident tracks are properly reported. A link is provided to look at at the readers discretion (here)[https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_all_sector_pcal_sfxy.png] 
+
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_all_sector_pcal_sfxy.png)
 
 A zoomed in version of the cut region is presented here also for one sector with the first four cuts implemented to find a pseudo-electron candidate. 
