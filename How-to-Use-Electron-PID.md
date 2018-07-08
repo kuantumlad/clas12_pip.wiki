@@ -6,6 +6,8 @@
 
 3. [Advanced Usage](#advanced-usage)
 
+The underlying structure of the code tries to utilize OOP to the fullest extent possible so that the user only supplies basic information for processing events. A flowchart [here](here) presents in a diagrammatic way the execution of the underlying structure. 
+
 # Setting up your Code
 
 There are several items that need carried out first in order to correctly implement the class responsible for electron pid. 
