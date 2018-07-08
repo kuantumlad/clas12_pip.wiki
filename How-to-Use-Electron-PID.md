@@ -6,7 +6,7 @@
 
 3. [Advanced Usage](#advanced-usage)
 
-The underlying structure of the code tries to utilize OOP to the fullest extent possible so that the user only supplies basic information for processing events. A flowchart [here](here) presents in a diagrammatic way the execution of the underlying structure. 
+The underlying structure of the code tries to utilize OOP to the fullest extent possible so that the user only supplies basic information for processing events. Below is a flowchart presenting in a diagrammatic way the execution of the underlying structure. 
 
 # Setting up your Code
 
@@ -77,6 +77,5 @@ The return of getResult is a boolean and the index of the electron candidate wit
 Below is a link that provides an out of the box working example to better see how all the `RunPropertiesLoader`, ` CutLoader`, and `ElectronPID` classes work together for a simple pid experience. 
 
 [View example script](https://github.com/kuantumlad/clas12_pip/blob/master/pip_example.groovy)
-
 
 # Advanced Usage
