@@ -15,10 +15,10 @@ This section covers the procedure used in selecting an electron candidate from t
 | Cut Name |
 |--|
 | Negative Charge              |
-| PCAL Fiducial Cut            |
 | DC Region 1 Fiducial Cut     | 
 | DC Region 2 Fiducial Cut     |
 | DC Region 3 Fiducial Cut     |
+| PCAL Fiducial Cut            |
 | Sampling Fraction Cut        |
 | FTOF Hit Response            | 
 | HTCC Nphe Cut                |
@@ -37,6 +37,10 @@ This section covers the procedure used in selecting an electron candidate from t
 | PCAL Energy Deposited Cut |
 </td></tr> </table>
 
+
+***
+
+***
 
 ## Comparison between PIP and EventBuilder Implementation
 The following briefly outlines what is carried out in both EventBuilder and PIP to assign a particle an electron 'tag'.
@@ -62,14 +66,13 @@ A similar approach to EventBuilder is taken in the PIP framework. Particle ID Pa
 
 EventBuilder in its current stage does not implement fiducial cuts, whereas PIP does. The fiducial regions that PIP accounts for include DC regions 1 through 3, and PCAL edges. Tracks outside a local fiducial region are poorly reconstructed and in the case of the PCAL may not correctly represent the energy of the track. To remove these regions PIP draws from a database containing tight, nominal, and loose values which allows for easy of use during systematic error studies which rely heavily on altering the cut boundaries. In its current form the cut boundaries where taken by eye where there was a noticeable drop is rates across the local hit region. It is critical to implement these cuts first as many other variables may poorly represent the data. For example the sampling fraction plots will contain poorly reconstructed tracks at the higher momentum range resulting in poor sampling fraction fits and thus poorly defined momentum and sector dependent sampling fraction cuts.
 
-The 2D histograms below present fiducial cuts (red lines) implemented for each detector volume in the order they occur within the code.
+The 2D histograms below present fiducial cuts (red lines) implemented for each detector volume in the order they occur within the code.  
 
-### a. PCAL Fiducial Cut
-Creating the boundary for this cut first requires finding a pseudo electron candidate; pseudo in the sense that a plausible electron must be identified from a handful of cuts before determining the cut region. This reasons for this is each of the negatively charged particles have a unique fiducial region that is dependent on how they interact with the calorimeter detector volume.   
+### a. Drift Chamber Fiducial Cut
+DC Fiducial Cuts for all charged tracks. The hit position of a track is displayed in the coordinate system of the hall. Hit positions within each detector volume are determined by using the REC::Traj banks x and y variables at each super layer of the drift chambers as determined by reconstruction. Sector based information is provided in the REC::Track bank. 
 
-### b. Drift Chamber Fiducial Cut
-DC Fiducial Cuts for all charged tracks.
-
+### b. PCAL Fiducial Cut
+Creating the boundary for this cut first requires finding a pseudo electron candidate; pseudo in the sense that a plausible electron must be identified from a handful of cuts before determining the cut region. This reasons for this is each of the negatively charged particles have a unique fiducial region that is dependent on how they interact with the calorimeter detector volume. Another way of deterring the fiducial region of the PCAL is by mapping out the value of a track's sampling fraction over the surface of the detector. Thereby this allows one to see how far in from the edge of the detector the shower created by incident tracks are properly reported.
 
 ## Comparison between PIP and EventBuilder Sampling Fraction Cuts 
 Below are plots featuring results from both PIP and EventBuilder for the electron candidate for a given sector from _run 4031_. Electron candidates from EventBuilder, which preferentially takes the primary electron track and places in the first element of "REC::Particle", are plotted by choosing only tracks with index 0 and PID == 11.
