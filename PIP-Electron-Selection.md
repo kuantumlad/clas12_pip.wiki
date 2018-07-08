@@ -4,6 +4,7 @@
 2. [Comparison between PIP and EventBuilder Implementation](#comparison-between-pip-and-eventbuilder-implementation)
 3. [Comparison between PIP and EventBuilder Fiducial Region Cuts](#Comparison-between-PIP-and-EventBuilder-Fiducial-Region-Cuts)
 4. [Comparison between PIP and EventBuilder Sampling Fraction Cuts](#Comparison-between-PIP-and-EventBuilder-Sampling-Fraction-Cuts)
+5. [Testing Section](#testing-section)
 
 ## 1. PIP and EventBuilder Cuts 
 This section covers the procedure used in selecting an electron candidate from the event. The following list represents the order of the cuts applied: 
@@ -79,3 +80,6 @@ Below is an example of the sampling fraction per sector with the EventBuilder sa
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/clas12pid/Slide1.png)
 
 Whereas in PIP the electron candidate sampling fraction cut is implemented based on subset of the data from the run. As seen here
+
+
+## Testing Here
