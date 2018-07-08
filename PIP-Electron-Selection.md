@@ -125,11 +125,14 @@ On the other hand to see the stacked effect of multiple cuts being applied in a 
 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/cut_rates_4013.png)
 
+
+### a. Final PIP Kinematic Sample 
 Lastly the final sample of electron candidates as determined by PIP versus EventBuilder for three kinematic variables: momentum, theta, and phi, are plotted for comparison. 
 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_comp_el_pid.png)
 
 The final invariant mass spectrum produced by PIP.
+
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_w_bc.png)
 
- 
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_comp_q2x.png)
