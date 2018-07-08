@@ -2,10 +2,10 @@
 
 1. [Particle ID Package (PIP) and EventBuilder Cuts](#pip-and-eventbuilder-cuts)
 2. [Comparison between PIP and EventBuilder Implementation](#comparison-between-pip-and-eventbuilder-implementation)
-*[Comparison between PIP and EventBuilder Fiducial Region Cuts](#Comparison-between-PIP-and-EventBuilder-Fiducial-Region-Cuts)
-*[Comparison between PIP and EventBuilder Sampling Fraction Cuts](#Comparison-between-PIP-and-EventBuilder-Sampling-Fraction-Cuts)
+3. [Comparison between PIP and EventBuilder Fiducial Region Cuts](#Comparison-between-PIP-and-EventBuilder-Fiducial-Region-Cuts)
+4. [Comparison between PIP and EventBuilder Sampling Fraction Cuts](#Comparison-between-PIP-and-EventBuilder-Sampling-Fraction-Cuts)
 
-## 1. PIP and EventBuilder Cuts 
+## PIP and EventBuilder Cuts 
 This section covers the procedure used in selecting an electron candidate from the event. The following list represents the order of the cuts applied: 
 
 <table>
@@ -38,7 +38,7 @@ This section covers the procedure used in selecting an electron candidate from t
 </td></tr> </table>
 
 
-## 2. Comparison between PIP and EventBuilder Implementation
+## Comparison between PIP and EventBuilder Implementation
 The following briefly outlines what is carried out in both EventBuilder and PIP to assign a particle an electron 'tag'.
 ### a. EventBuilder Electron Selection
 
@@ -58,7 +58,7 @@ EventBuilder takes the tracks after reconstruction and assigns a tag to each tra
 ### b. PIP Electron Selection 
 A similar approach to EventBuilder is taken in the PIP framework. Particle ID Package (PIP) is a wrapper on top of EventBuilder which provides users with the ability to apply additional cuts for improved particle id. The `ElectronPID` class loops over all the REC::Particle bank tracks and assigns a boolean whether or not the track passed all the specified cuts in the PIP Cut table. It then returns the highest energy track among all electron candidates within the event. The return items is a Java object that with the key as a boolean, and the value as the index of the electron candidate within REC::Particle Bank. 
 
-### 3. Comparison between PIP and EventBuilder Fiducial Region Cuts
+### Comparison between PIP and EventBuilder Fiducial Region Cuts
 
 EventBuilder in its current stage does not implement fiducial cuts, whereas PIP does. The fiducial regions that PIP accounts for include DC regions 1 through 3, and PCAL edges. Tracks outside a local fiducial region are poorly reconstructed and in the case of the PCAL may not correctly represent the energy of the track. To remove these regions PIP draws from a database containing tight, nominal, and loose values which allows for easy of use during systematic error studies which rely heavily on altering the cut boundaries. In its current form the cut boundaries where taken by eye where there was a noticeable drop is rates across the local hit region. It is critical to implement these cuts first as many other variables may poorly represent the data. For example the sampling fraction plots will contain poorly reconstructed tracks at the higher momentum range resulting in poor sampling fraction fits and thus poorly defined momentum and sector dependent sampling fraction cuts.
 
@@ -71,7 +71,7 @@ Creating the boundary for this cut first requires finding a pseudo electron cand
 DC Fiducial Cuts for all charged tracks.
 
 
-## 4. Comparison between PIP and EventBuilder Sampling Fraction Cuts 
+## Comparison between PIP and EventBuilder Sampling Fraction Cuts 
 Below are plots featuring results from both PIP and EventBuilder for the electron candidate for a given sector from _run 4031_. Electron candidates from EventBuilder, which preferentially takes the primary electron track and places in the first element of "REC::Particle", are plotted by choosing only tracks with index 0 and PID == 11.
 
 ### a.EventBuilder SF Results:
@@ -79,7 +79,3 @@ Below is an example of the sampling fraction per sector with the EventBuilder sa
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/clas12pid/Slide1.png)
 
 Whereas in PIP the electron candidate sampling fraction cut is implemented based on subset of the data from the run. As seen here
-
-
-## Testing Section
-Hi you made it!
