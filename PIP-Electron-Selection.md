@@ -83,7 +83,7 @@ A zoomed in version of the cut region is presented here also for one sector with
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_3049_el_pcalhitxy_cutlvl4_final.png)
 
 ## Comparison between PIP and EventBuilder Sampling Fraction Cuts 
-Below are plots featuring results from both PIP and EventBuilder for the electron candidate for a given sector from _run 4031_. Electron candidates from EventBuilder, which preferentially takes the primary electron track and places in the first element of "REC::Particle", are plotted by choosing only tracks with index 0 and PID == 11.
+Below are plots featuring results from both PIP and EventBuilder for the electron candidate for a given sector from _run 4031_. Electron candidates from EventBuilder, which preferentially takes the primary electron track and places in the first element of "REC::Particle", are plotted by choosing only tracks with index 0 and PID == 11. This cut is crucial for separating negative pions from electron candidates in the final sample of electron candidates. It is also effective because the two particle types have distinct sampling fraction signatures in the calorimeters. 
 
 ### a.EventBuilder SF Results:
 Below is an example of the sampling fraction per sector with the EventBuilder sampling fraction cut overlaid on each. The fit was produced by fitting a momentum dependent function of the form to the sampling fraction integrated over all sectors.  are of candidate particles that are in the zeroth index of the REC::Particle bank with a defined PID of 11. 
@@ -91,4 +91,4 @@ Below is an example of the sampling fraction per sector with the EventBuilder sa
 
 ### b. PIP SF Result:
 
-Whereas in PIP the electron candidate sampling fraction cut is implemented based on subset of the data from the run. As seen here
+Whereas in PIP the electron candidate sampling fraction cut is implemented based on subset of the data from the a specified run. Calculating the constants for a defined fit to the sampling fraction is not a straight forward procedure. Firstly, at high momentum the sampling fraction is weighted downward due to the deposited energy not being fully contained within the detector volume. To extract the fit parameters the SF was sliced in momentum bins, and at larger momentum a gaussian fit to the SF resulted in poor estimation of the mean because the deposited energy was not fully reconstructed. By implementing fiducial cuts first this issue was then resolved.
