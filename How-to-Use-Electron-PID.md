@@ -43,9 +43,10 @@ cut_loader.printRunCuts();
 ```
 
 ### 2. Setting up for Particle Selection
-After the run properties are loaded the next step is initializing the ElectronPID class and the associated cuts. This can be done by writing the cuts using the following template from this [link](https://github.com/kuantumlad/clas12_phi/blob/event_refactor/run_db/cut_config.json). This feature will greatly enhance the understanding of how each cut affect the data.  
+After the run properties are loaded the next step is initializing the ElectronPID class and the associated cuts. This can be done by writing the cuts using the following template from this [link](https://github.com/kuantumlad/clas12_phi/blob/event_refactor/run_db/cut_config.json). The json files is then passed to the `ElectronPID` class constructor. This feature will greatly enhance the understanding of how each cut affect the data. 
 
 ```javascript
+String my_cuts = "cut_config.json";
 ElectronPID find_el = new ElectronPID();
 ```
 
@@ -64,14 +65,16 @@ while( reader.hasEvent() ){
     DataEvent event = reader.getNextEvent();
     
     HashMap<Boolean, int> m_el_result = find_el.getResult(event);
+    Particle my_electron = find_el.getParticle(event);
+
 }
 ```
-The return of getResult is a boolean and the index of the electron candidate within the REC::Particle bank. The index can be used to create plots indicating the electron candidate properties with the other banks.
+The return of getResult is a boolean and the index of the electron candidate within the REC::Particle bank. The index can be used to create plots indicating the electron candidate properties with the other banks. Likewise, the user can request a coatjava `Particle` object to be returned by calling the `getParticle(event)` method. Both methods return the most energetic electron in the event that has passed all cuts.
 # Implementation in groovy
 
 Below is a link that provides an out of the box working example to better see how all the `RunPropertiesLoader`, ` CutLoader`, and `ElectronPID` classes work together for a simple pid experience. 
 
-[View example script](https://github.com/kuantumlad/clas12_pip/blob/master/test_pid.groovy)
+[View example script](https://github.com/kuantumlad/clas12_pip/blob/master/pip_example.groovy)
 
 
 # Advanced Usage
