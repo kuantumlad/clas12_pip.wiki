@@ -92,6 +92,8 @@ Below is an example of the sampling fraction per sector with the EventBuilder sa
 ### b. PIP SF Result:
 
 Whereas in PIP the electron candidate sampling fraction cut is implemented based on subset of the data from the a specified run. Calculating the constants for a defined fit to the sampling fraction is not a straight forward procedure. Firstly, at high momentum the sampling fraction is weighted downward due to the deposited energy not being fully contained within the detector volume. To extract the fit parameters the SF was sliced in momentum bins, and at larger momentum a gaussian fit to the SF resulted in poor estimation of the mean because the deposited energy was not fully reconstructed. By implementing fiducial cuts first this issue was then resolved. 
-The difference between the run/sector dependent cuts that were implemented in PIP (left) versus EventBuilder (right) is provided below. It is important to note that EventBuilder cuts on the SF v.s. Total Energy deposited rather than SF v.s. momentum of the track. 
+The difference between the run/sector dependent cuts that were implemented in PIP (left) versus EventBuilder (right) is provided below. It is important to note that EventBuilder cuts on the SF v.s. Total Energy deposited rather than SF v.s. momentum of the track. The functional form of the sampling fraction fits used in PIP are 
 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_el_sector_ectotp_comp.png)
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\mathcal{W}(A,f)&space;=&space;(T,\bar{f})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathcal{W}(A,f)&space;=&space;(T,\bar{f})" title="\mathcal{W}(A,f) = (T,\bar{f})" /></a>
