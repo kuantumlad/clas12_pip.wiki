@@ -89,4 +89,6 @@ Below are plots featuring results from both PIP and EventBuilder for the electro
 Below is an example of the sampling fraction per sector with the EventBuilder sampling fraction cut overlaid on each. The fit was produced by fitting a momentum dependent function of the form to the sampling fraction integrated over all sectors.  are of candidate particles that are in the zeroth index of the REC::Particle bank with a defined PID of 11. 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/clas12pid/Slide1.png)
 
+### b. PIP SF Result:
+
 Whereas in PIP the electron candidate sampling fraction cut is implemented based on subset of the data from the run. As seen here
