@@ -1,7 +1,7 @@
 # Contents 
-1. PIP and EventBuilder Cuts
-2. Comparison between PIP and EventBuilder Implementation
-3. Comparison between PIP and EventBuilder Timing Cuts
+1. [PIP and EventBuilder Cuts](#pip-and-eventbuilder-cuts)
+2. [Comparison between PIP and EventBuilder Implementation](#comparison-between-pip-and-eventbuilder-implementation)
+3. [Comparison between PIP and EventBuilder Timing Cuts](#comparison-between-pip-and-eventbuilder-timing-cuts)
 4. 
 
 # 1. PIP and EventBuilder Cuts 
