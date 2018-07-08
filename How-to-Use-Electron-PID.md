@@ -2,7 +2,7 @@
 
 1. [Setting up your Code](#setting-up-your-code)
 
-2. [Implementation in groovy](#implmentation-in-groovy)
+2. [Implementation in groovy](#implementation-in-groovy)
 
 3. [Advanced Usage](#advanced-usage)
 
