@@ -101,3 +101,9 @@ The difference between the run/sector dependent cuts that were implemented in PI
 The first coefficient in the sigma fit is due to leakage within a PMT and PMT to PMT calibrations, the second is a result of statistical fluctuation, and the third is a result of the noise introduced to the PMT's signal. 
 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_el_sector_ectotp_comp.png)
+
+## Comparison between PIP and EventBuilder Minimum Momentum Cuts
+Low momentum electron candidates are removed by requiring their momentum to be greater than 1.5 GeV for this particular run. This value is scaled down to 1.0 GeV and 0.5 GeV for runs with beam energy of 6.4 GeV and 2.2 GeV respectively. The red line shows where the cut is made. 
+
+![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h_4013_thetap_comp.png)
+
