@@ -69,7 +69,7 @@ EventBuilder in its current stage does not implement fiducial cuts, whereas PIP 
 The 2D histograms below present fiducial cuts (red lines) implemented for each detector volume in the order they occur within the code.  
 
 ### a. Drift Chamber Fiducial Cut
-DC Fiducial Cuts for all charged tracks. The hit position of a track is displayed in the coordinate system of the hall. Hit positions within each detector volume are determined by using the REC::Traj banks x and y variables at each super layer of the drift chambers as determined by reconstruction. Sector based information is provided in the REC::Track bank. The cut boundary is shown for the drift chamber in region 2 below before, after, and with all the sectors rotated together. 
+DC Fiducial Cuts for all charged tracks. The hit position of a track is displayed in the coordinate system of the hall. Hit positions within each detector volume are determined by using the REC::Traj banks x and y variables at each super layer of the drift chambers as determined by reconstruction. Sector based information is provided in the REC::Track bank. The cut boundary, denoted by the red line, is shown for the drift chamber in region 2 in the following plot for all negative tracks before cuts (left), after fiducial cut (middle), and with all the sectors rotated together (right). Here the data is taken from an in-bending run, meaning the electron's trajectory is closer to the beam line, whereas for an out-bending run the negative tracks would hit toward the middle of the drift chambers. The degree of this depends on the magnetic field strength. 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/h2_el_dchit_R2_traj_cuts.png)
 
 
