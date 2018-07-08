@@ -1,10 +1,10 @@
 # Contents
 
-1. Setting up your Code
+1. [Setting up your Code](#setting-up-your-code)
 
-2. Implementation in groovy
+2. [Implementation in groovy](#implmentation-in-groovy)
 
-3. Advanced Usage
+3. [Advanced Usage](#advanced-usage)
 
 # Setting up your Code
 
