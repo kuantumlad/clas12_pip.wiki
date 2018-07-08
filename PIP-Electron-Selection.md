@@ -1,7 +1,7 @@
 # Contents
 
 1. [Particle ID Package (PIP) and EventBuilder Cuts](#1.-pip-and-eventbuilder-cuts)
-2. [Comparison between PIP and EventBuilder Implementation](#comparison-between-pip-and-eventbuilder-implementation)
+2. [Comparison between PIP and EventBuilder Implementation](#2.-comparison-between-pip-and-eventbuilder-implementation)
 3. [Comparison between PIP and EventBuilder Fiducial Region Cuts](#Comparison-between-PIP-and-EventBuilder-Fiducial-Region-Cuts)
 4. [Comparison between PIP and EventBuilder Sampling Fraction Cuts](#Comparison-between-PIP-and-EventBuilder-Sampling-Fraction-Cuts)
 5. [Testing Section](#testing-section)
