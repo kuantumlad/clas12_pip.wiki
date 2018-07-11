@@ -13,9 +13,9 @@ This section covers the procedure used by PIP and EventBuilder in selecting hadr
 
 | Cut Name |
 |--|
-| Positive Charge Cut          |
-| Beta Cut                   | 
-
+| Positive Charge Cut / Negative Charge                        |
+| Beta Cut                                                     | 
+| DC Fiducial Cuts for Positive / Negatively Charged Particles |
 </td><td>
 
 | Cut Name |
