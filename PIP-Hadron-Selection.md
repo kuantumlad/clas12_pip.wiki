@@ -15,7 +15,7 @@ This section covers the procedure used by PIP and EventBuilder in selecting hadr
 |--|
 | EventBuilder PID |
 | Charged Cut |
-| Beta Cut  | 
+| Beta MLE Cut  | 
 | DC Fiducial Cuts Charged Particles |
 </td><td>
 
