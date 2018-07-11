@@ -5,7 +5,7 @@
 4. 
 
 # 1. PIP and EventBuilder Cuts 
-This section covers the procedure used by PIP and EventBuilder in selecting hadron candidates from an event. The ordered cut list below illustrates the similarities and differences between the two. 
+This section covers the procedure used by PIP and EventBuilder in selecting hadron candidates from an event. The ordered cut list below illustrates the similarities and differences between the two. EventBuilder PID IS temp!!! Just for slides rn.
 
 <table>
 <tr><th>PIP Cuts </th><th>EventBuilder Cuts </th></tr>
@@ -13,6 +13,7 @@ This section covers the procedure used by PIP and EventBuilder in selecting hadr
 
 | Cut Name |
 |--|
+| EventBuilder PID |
 | Charged Cut |
 | Beta Cut  | 
 | DC Fiducial Cuts Charged Particles |
