@@ -4,8 +4,6 @@
 
 2. [Implementation in groovy](#implementation-in-groovy)
 
-3. [Advanced Usage](#advanced-usage)
-
 The underlying structure of the code tries to utilize OOP to the fullest extent possible so that the user only supplies basic information for processing events. Below is a flowchart presenting in a diagrammatic way the execution of the underlying structure. 
 ![alt text](https://userweb.jlab.org/~bclary/gitwiki_pics/pippid/electron_pid_flowchart.png)
 
@@ -79,4 +77,3 @@ Below is a link that provides an out of the box working example to better see ho
 
 [View example script](https://github.com/kuantumlad/clas12_pip/blob/master/pip_example.groovy)
 
-# Advanced Usage
