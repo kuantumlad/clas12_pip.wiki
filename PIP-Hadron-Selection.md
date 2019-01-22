@@ -2,7 +2,6 @@
 1. [PIP and EventBuilder Cuts](#pip-and-eventbuilder-cuts)
 2. [Comparison between PIP and EventBuilder Implementation](#comparison-between-pip-and-eventbuilder-implementation)
 3. [Comparison between PIP and EventBuilder Timing Cuts](#comparison-between-pip-and-eventbuilder-timing-cuts)
-4. 
 
 # 1. PIP and EventBuilder Cuts 
 This section covers the procedure used by PIP and EventBuilder in selecting hadron candidates from an event. The ordered cut list below illustrates the similarities and differences between the two. EventBuilder PID IS temp!!! Just for slides rn.
